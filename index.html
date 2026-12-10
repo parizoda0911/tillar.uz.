@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>LinguaGo — 5 tilni gaplar bilan o‘rgan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="on-landing">
+  <!-- ============ LANDING PAGE ============ -->
+  <div id="landing">
+    <div id="bubbles"></div>
+
+    <header class="hero grad">
+      <div class="wrap">
+        <nav>
+          <span>🌍 LinguaGo</span>
+          <a class="btn sm" href="#auth" data-open-auth>Kirish</a>
+        </nav>
+        <h1>5 ta tilni <br>gaplar bilan o‘rgan</h1>
+        <p>YouTube video darslar, testlar va har oy sertifikat — hammasi bir joyda.</p>
+        <a class="btn white" href="#auth" data-open-auth>Bepul boshlash 🚀</a>
+        <div class="flags"><span>🇬🇧</span><span>🇹🇷</span><span>🇷🇺</span><span>🇰🇷</span><span>🇨🇳</span></div>
+      </div>
+    </header>
+
+    <section>
+      <div class="wrap">
+        <h2>Nega LinguaGo?</h2>
+        <div class="grid">
+          <div class="card rev"><div class="i">💬</div><h3>Gaplar bilan</h3><p>So‘z yodlash emas, tayyor gaplar.</p></div>
+          <div class="card rev"><div class="i">▶️</div><h3>YouTube darslar</h3><p>Har til uchun tanlangan video darslar.</p></div>
+          <div class="card rev"><div class="i">✅</div><h3>Testlar</h3><p>Talaffuzni tinglab, tarjimasini toping.</p></div>
+          <div class="card rev"><div class="i">🛡️</div><h3>Halol natija</h3><p>Testda sahifadan chiqilsa ogohlantiriladi. AI ishlatilgani aniqlanmaydi.</p></div>
+          <div class="card rev"><div class="i">🎓</div><h3>Oylik sertifikat</h3><p>O‘qigan tilingda yoziladi.</p></div>
+          <div class="card rev"><div class="i">🔐</div><h3>Shaxsiy hisob</h3><p>Login, parol va o‘z progressing.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Sertifikat olish sharti</h2>
+        <div class="grid">
+          <div class="card rev"><div class="i">1️⃣</div><h3>2 ta video</h3><p>Oy davomida kamida 2 ta video darsni ko‘r.</p></div>
+          <div class="card rev"><div class="i">2️⃣</div><h3>10 ta to‘g‘ri javob</h3><p>Testlarda oyiga 10 ta to‘g‘ri javob ber.</p></div>
+          <div class="card rev"><div class="i">3️⃣</div><h3>Sertifikat</h3><p>Chop et yoki PDF qilib saqla.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="cta grad rev">
+        <h2>Bugun boshla!</h2>
+        <a class="btn white" href="#auth" data-open-auth>Platformaga o‘tish →</a>
+      </div>
+    </div>
+
+    <footer>© 2026 LinguaGo</footer>
+  </div>
+
+  <section class="auth-screen" id="auth-screen" hidden>
+    <div class="auth-showcase">
+      <div class="auth-brand"><span class="brand-mark">L</span><span>lingua</span></div>
+      <span class="auth-kicker">✨ <span>Yangi tillar — yangi imkoniyatlar</span></span>
+      <h1>Gapiring.<br>O‘rganing.<br><span style="color:#c6bcff">Dunyo bilan</span> tanishing.</h1>
+      <p>Har kuni kichik mashqlar orqali yangi tilni o‘rganing. So‘zlar emas — hayotda ishlatiladigan gaplar.</p>
+      <div class="auth-language-pills" aria-label="Mavjud tillar">
+        <span>🇬🇧 English</span><span>🇹🇷 Türkçe</span><span>🇷🇺 Русский</span><span>🇰🇷 한국어</span><span>🇨🇳 中文</span><span>💻 IT English</span>
+      </div>
+      <p class="auth-footnote">O‘rganish yo‘lingiz sizga mos. Birinchi darsingizni bugun boshlang.</p>
+    </div>
+    <div class="auth-card">
+      <button class="auth-back" id="auth-back" type="button">← Bosh sahifa</button>
+      <h2 id="auth-title">Xush kelibsiz!</h2>
+      <p class="auth-subtitle" id="auth-subtitle">Hisobingizga kiring va o‘rganishni davom ettiring.</p>
+      <div class="auth-tabs" role="tablist" aria-label="Hisobga kirish yoki ro‘yxatdan o‘tish">
+        <button class="auth-tab active" id="login-tab" type="button" role="tab" aria-selected="true">Kirish</button>
+        <button class="auth-tab" id="register-tab" type="button" role="tab" aria-selected="false">Ro‘yxatdan o‘tish</button>
+      </div>
+      <form id="auth-form">
+        <label class="auth-field" id="name-field" hidden>Ismingiz
+          <input id="auth-name" name="name" type="text" autocomplete="name" maxlength="60" placeholder="Ism va familiya">
+        </label>
+        <label class="auth-field">Email manzilingiz
+          <input id="auth-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="siz@example.com">
+        </label>
+        <label class="auth-field">Parol
+          <span class="auth-password-wrap">
+            <input id="auth-password" name="password" type="password" autocomplete="current-password" required minlength="8" placeholder="Kamida 8 ta belgi">
+            <button class="auth-password-toggle" id="toggle-password" type="button">Ko‘rsatish</button>
+          </span>
+        </label>
+        <label class="auth-field" id="confirm-field" hidden>Parolni tasdiqlang
+          <span class="auth-password-wrap">
+            <input id="auth-confirm" name="confirm" type="password" autocomplete="new-password" minlength="8" placeholder="Parolni qayta kiriting">
+            <button class="auth-password-toggle" id="toggle-confirm" type="button">Ko‘rsatish</button>
+          </span>
+        </label>
+        <button class="auth-submit" id="auth-submit" type="submit">Kirish</button>
+        <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
+      </form>
+      <p class="auth-privacy">🔒 Demo platforma: akkaunt ma’lumotlari faqat ushbu brauzer va qurilmada saqlanadi. Haqiqiy, internet orqali ishlaydigan login tizimi uchun server kerak bo‘ladi.</p>
+    </div>
+  </section>
+
+  <div class="app" id="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">L</span><span class="brand-name">lingua</span></div>
+      <p class="side-label">O‘rganish</p>
+      <nav class="nav" aria-label="Asosiy menyu">
+        <button class="active" data-view="home"><span class="nav-icon">⌂</span><span class="nav-label">Bosh sahifa</span></button>
+        <button data-view="lessons"><span class="nav-icon">▤</span><span class="nav-label">Gaplar bilan dars</span></button>
+        <button data-view="videos"><span class="nav-icon">▷</span><span class="nav-label">Videolar</span></button>
+        <button data-view="quiz"><span class="nav-icon">✓</span><span class="nav-label">Test</span></button>
+        <button data-view="cert"><span class="nav-icon">✧</span><span class="nav-label">Sertifikat</span></button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="privacy-card">
+        <strong>🔒 Maxfiylik birinchi o‘rinda</strong>
+        <p>Mashq faolligi faqat shu qurilmada saqlanadi. Mikrofon va kamera ruxsati so‘ralmaydi. AI murabbiy — hozircha demo.</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="breadcrumb">Lingua <span aria-hidden="true">/</span> <span id="crumb">Bosh sahifa</span></div>
+        <div class="top-actions">
+          <label class="sr-only" for="language">O‘rganiladigan til</label>
+          <select class="language-select" id="language" aria-label="O‘rganiladigan til">
+            <option value="en">🇬🇧 Ingliz tili</option>
+            <option value="it">💻 IT ingliz tili</option>
+            <option value="tr">🇹🇷 Turk tili</option>
+            <option value="ru">🇷🇺 Rus tili</option>
+            <option value="ko">🇰🇷 Koreys tili</option>
+            <option value="zh">🇨🇳 Xitoy tili</option>
+          </select>
+          <label class="sr-only" for="level">O‘rganish darajasi</label>
+          <select class="level-select" id="level" aria-label="O‘rganish darajasi">
+            <option value="A1">A1 · Boshlang‘ich</option>
+            <option value="A2">A2 · Boshlang‘ich+</option>
+            <option value="B1">B1 · O‘rta</option>
+            <option value="B2">B2 · O‘rta+</option>
+            <option value="C1">C1 · Yuqori</option>
+            <option value="C2">C2 · Mukammal</option>
+          </select>
+          <button class="outline-button admin-open" id="admin-open" type="button">⚙ Admin</button>
+          <div class="profile"><span class="avatar" id="avatar">O</span><span id="profile-name">O‘quvchi</span><button class="logout-button" id="logout-button" type="button">Chiqish</button></div>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="view active" id="home-view">
+          <div class="welcome">
+            <div class="eyebrow">Bugun ham ozgina — katta qadam</div>
+            <h1>Salom, <span id="greeting-name">O‘quvchi</span>! 👋</h1>
+            <p class="subheading">Bugungi mashqingizni davom ettiring — siz uddalaysiz.</p>
+          </div>
+          <div class="dashboard-grid">
+            <article class="hero-card">
+              <div class="hero-copy">
+                <span class="hero-tag"><span id="hero-flag">🇬🇧</span> <span id="hero-language">Ingliz tili</span> · <span id="hero-level">A1</span></span>
+                <h2>So‘z emas, gap o‘rganing</h2>
+                <p>Haqiqiy hayotda ishlatiladigan iboralarni eshiting, tushuning va mashq qiling.</p>
+                <button class="primary-light" data-go="lessons">Darsni boshlash <span aria-hidden="true">→</span></button>
+              </div>
+            </article>
+            <article class="card goal-card">
+              <div class="card-heading"><h3>Kunlik maqsad</h3><span>🎯</span></div>
+              <div class="small-muted">Bugun o‘rganilgan gaplar</div>
+              <div class="goal-number"><span id="today-count">0</span> <span>/ 5 gap</span></div>
+              <div class="progress-track"><div class="progress-fill" id="daily-progress"></div></div>
+              <div class="goal-foot"><span>Har kuni 5 daqiqa</span><span id="goal-percent">0%</span></div>
+            </article>
+          </div>
+          <div class="stats">
+            <div class="stat-card"><span class="stat-icon">🔥</span><div><span class="stat-value" id="streak-count">0 kun</span><span class="stat-label">Ketma-ket o‘qish</span></div></div>
+            <div class="stat-card"><span class="stat-icon">💬</span><div><span class="stat-value" id="total-count">0</span><span class="stat-label">O‘rganilgan gaplar</span></div></div>
+            <div class="stat-card"><span class="stat-icon">✨</span><div><span class="stat-value" id="ai-minutes">0 marta</span><span class="stat-label">AI mashq ishlatilgan · demo</span></div></div>
+          </div>
+          <div class="section-title"><h2>Bugungi dars</h2><button class="text-button" data-go="lessons">Barcha gaplar →</button></div>
+          <article class="lesson-card">
+            <div class="lesson-emoji">💬</div><div><h3 id="home-lesson-title">Tanishuv va salomlashish</h3><p>5 ta foydali gap · 4 daqiqa</p></div>
+            <button class="outline-button" data-go="lessons">Davom etish</button>
+          </article>
+          <article class="card phrase-card">
+            <div class="phrase-top">
+              <div><span class="phrase-label">BUGUNGI FOYDALI GAP</span><div class="phrase-original" id="home-phrase"></div><p class="phrase-translation" id="home-translation"></p></div>
+              <button class="sound-button" id="home-speak" aria-label="Gapni eshitish" title="Gapni eshitish">🔊</button>
+            </div>
+            <div class="phrase-actions"><button class="outline-button" id="home-learn">Gapni mashq qilish</button><button class="text-button" id="ai-coach">✦ AI murabbiydan izoh</button></div>
+            <div class="notice" id="ai-note" hidden></div>
+          </article>
+        </section>
+
+        <section class="view" id="lessons-view">
+          <div class="view-header"><div class="eyebrow">Gaplar bilan o‘rganing</div><h1>Amaliy iboralar</h1><p class="subheading">Yangi so‘zlarni alohida emas, kundalik gaplar ichida o‘zlashtiring.</p></div>
+          <div class="sentence-list" id="sentence-list"></div>
+        </section>
+
+        <section class="view" id="videos-view">
+          <div class="view-header"><div class="eyebrow">Ko‘ring va tinglang</div><h1>Video darslar</h1><p class="subheading">Til bo‘yicha qisqa video darslarni YouTube’dan topib ko‘ring.</p></div>
+          <div class="video-grid" id="video-grid"></div>
+          <p class="notice">Video havolalari YouTube qidiruviga olib boradi. Tashqi saytdagi kontent va reklama Lingua tomonidan boshqarilmaydi.</p>
+        </section>
+
+        <section class="view" id="quiz-view">
+          <div class="view-header"><div class="eyebrow">Bilimingizni mustahkamlang</div><h1>Gaplar testi</h1><p class="subheading">To‘g‘ri tarjimani tanlang. Oylik sertifikat uchun 80% natija kerak.</p><p class="notice">Test paytida boshqa sahifaga o‘tilsa ogohlantirish ko‘rsatiladi. Brauzer ChatGPT yoki boshqa ilovadan foydalanilganini aniqlay olmaydi.</p></div>
+          <article class="card quiz-card">
+            <div class="quiz-progress"><span id="question-count">Savol 1 / 5</span><span id="quiz-score">To‘g‘ri: 0</span></div>
+            <div class="progress-track"><div class="progress-fill" id="quiz-progress"></div></div>
+            <h2 class="quiz-question" id="quiz-question"></h2>
+            <div class="answer-list" id="answer-list"></div>
+            <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+            <button class="primary-button" id="quiz-next" hidden>Keyingi savol →</button>
+          </article>
+        </section>
+
+        <section class="view" id="cert-view">
+          <div class="view-header"><div class="eyebrow">Har oy yangi marraga</div><h1>Oylik sertifikat</h1><p class="subheading">Sertifikat o‘rgangan tilingizda tayyorlanadi.</p></div>
+          <div class="certificate-panel">
+            <article class="card certificate-progress">
+              <div class="card-heading"><h3>Oylik maqsad</h3><span>🏆</span></div>
+              <p class="small-muted">Sertifikat olish uchun shu oyda 5 ta darsni yakunlang va testdan kamida 80% oling.</p>
+              <div class="requirement"><span>Yakunlangan darslar</span><strong><span id="lesson-progress">0</span> / 5</strong></div>
+              <div class="progress-track"><div class="progress-fill" id="lesson-progress-bar"></div></div>
+              <div class="requirement"><span>Eng yaxshi test natijasi</span><strong id="best-score">Hali topshirilmagan</strong></div>
+              <div class="notice" id="cert-status">Maqsadga yetish uchun darslarni bajaring va testni topshiring.</div>
+            </article>
+            <div>
+              <article class="card certificate-paper" id="certificate-paper">
+                <div class="cert-star">✦ ✧ ✦</div><h2 id="cert-title">Certificate of Achievement</h2>
+                <p id="cert-intro">This certificate is proudly presented to</p>
+                <input class="certificate-name" id="student-name" value="O‘quvchi" aria-label="Sertifikatdagi ism">
+                <p id="cert-body">for successfully completing the monthly language learning goal in</p>
+                <p><strong id="cert-language">English</strong></p>
+                <p class="cert-small" id="cert-date"></p>
+              </article>
+              <div class="certificate-actions"><button class="primary-button" id="print-certificate" disabled>🖨 Sertifikatni chiqarish</button></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <div class="admin-modal" id="admin-modal" hidden>
+    <section class="admin-dialog" role="dialog" aria-modal="true" aria-labelledby="admin-title">
+      <header class="admin-header">
+        <div><span class="eyebrow">Kontent boshqaruvi</span><h2 id="admin-title">Admin panel</h2></div>
+        <button class="admin-close" id="admin-close" type="button" aria-label="Admin panelni yopish">×</button>
+      </header>
+      <p class="notice">Demo rejimi: admin paneli hozircha barcha kirgan foydalanuvchilarga ochiq va ma’lumotlar shu brauzerda saqlanadi. Haqiqiy admin himoyasi uchun server kerak.</p>
+      <div class="admin-forms">
+        <form class="card admin-form" id="admin-question-form">
+          <h3>Test savoli qo‘shish</h3>
+          <label class="auth-field">Til
+            <select class="admin-input" name="language" required>
+              <option value="en">Ingliz tili</option><option value="it">IT ingliz tili</option><option value="tr">Turk tili</option>
+              <option value="ru">Rus tili</option><option value="ko">Koreys tili</option><option value="zh">Xitoy tili</option>
+            </select>
+          </label>
+          <label class="auth-field">Daraja
+            <select class="admin-input" name="level" required>
+              <option value="A1">A1 · Boshlang‘ich</option><option value="A2">A2 · Boshlang‘ich+</option><option value="B1">B1 · O‘rta</option>
+              <option value="B2">B2 · O‘rta+</option><option value="C1">C1 · Yuqori</option><option value="C2">C2 · Mukammal</option>
+            </select>
+          </label>
+          <label class="auth-field">Savol
+            <input class="admin-input" name="question" type="text" maxlength="240" required>
+          </label>
+          <label class="auth-field">Javob 1<input class="admin-input" name="answer1" type="text" maxlength="160" required></label>
+          <label class="auth-field">Javob 2<input class="admin-input" name="answer2" type="text" maxlength="160" required></label>
+          <label class="auth-field">Javob 3<input class="admin-input" name="answer3" type="text" maxlength="160" required></label>
+          <label class="auth-field">To‘g‘ri javob
+            <select class="admin-input" name="correct" required><option value="0">Javob 1</option><option value="1">Javob 2</option><option value="2">Javob 3</option></select>
+          </label>
+          <button class="primary-button" type="submit">Testga qo‘shish</button>
+        </form>
+        <form class="card admin-form" id="admin-video-form">
+          <h3>Dars videosi qo‘shish</h3>
+          <label class="auth-field">Til
+            <select class="admin-input" name="language" required>
+              <option value="en">Ingliz tili</option><option value="it">IT ingliz tili</option><option value="tr">Turk tili</option>
+              <option value="ru">Rus tili</option><option value="ko">Koreys tili</option><option value="zh">Xitoy tili</option>
+            </select>
+          </label>
+          <label class="auth-field">Daraja
+            <select class="admin-input" name="level" required>
+              <option value="A1">A1 · Boshlang‘ich</option><option value="A2">A2 · Boshlang‘ich+</option><option value="B1">B1 · O‘rta</option>
+              <option value="B2">B2 · O‘rta+</option><option value="C1">C1 · Yuqori</option><option value="C2">C2 · Mukammal</option>
+            </select>
+          </label>
+          <label class="auth-field">Dars mavzusi / video nomi<input class="admin-input" name="title" type="text" maxlength="120" required></label>
+          <label class="auth-field">YouTube havolasi<input class="admin-input" name="url" type="url" maxlength="500" placeholder="https://www.youtube.com/watch?v=..." required></label>
+          <button class="primary-button" type="submit">Videoga qo‘shish</button>
+        </form>
+      </div>
+      <section class="admin-items">
+        <h3>Qo‘shilgan kontent</h3>
+        <div id="admin-items-list"></div>
+      </section>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="main.js"></script>
+</body>
+</html>
